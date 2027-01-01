@@ -1,0 +1,26 @@
+﻿no,type,question,expected,keywords,source
+1,easy,What disguise name did Arjuna take in king Virata's court?,"Vrihannala, a dancing teacher",Vrihannala|Brihannala,"Virata Parva, ch. 1, p. 575"
+2,easy,Who was the preceptor who taught arms to the Pandava and Kaurava princes?,Drona,Drona,"Adi Parva, ch. 128, p. 133"
+3,easy,Who killed Jarasandha?,Bhima,Bhima|Bhimasena,"Sabha Parva, ch. 21, p. 245"
+4,easy,Who was the son of Arjuna and Subhadra?,Abhimanyu,Abhimanyu,"Sabha Parva, ch. 1, p. 12"
+5,easy,Which weapon bow of Arjuna was obtained at the burning of the Khandava forest?,Gandiva,Gandiva,"Udyoga Parva, ch. 158, p. 752"
+6,easy,Who was the father of Draupadi?,"Drupada, king of Panchala",Drupada,"Adi Parva, ch. 196, p. 193"
+7,easy,Who asked Yudhishthira questions by the lake where his brothers lay dead?,A Yaksha (Dharma in disguise),Yaksha,"Aranyaka Parva, ch. 305, p. 556"
+8,easy,Who followed Yama to win back the life of her husband Satyavan?,Savitri,Savitri,"Aranyaka Parva, ch. 294, p. 544"
+9,easy,Which river goddess was the mother of Bhishma?,Ganga,Ganga,"Adi Parva, ch. 1, p. 5"
+10,easy,Who was the dice player that Duryodhana used against Yudhishthira?,Sakuni (Shakuni),Sakuni|Shakuni,"Sabha Parva, ch. 44, p. 262"
+11,hard,Who narrated the Mahabharata to King Janamejaya?,"Vaisampayana, at Vyasa's command",Vaisampayana|Vaishampayana,"Adi Parva, ch. 55, p. 60"
+12,hard,How was Dronacharya misled into laying down his weapons?,He was told Aswatthaman was dead; it was an elephant of that name,elephant|Aswatthaman|Ashwatthama,"Drona Parva, ch. 174, p. 1132"
+13,hard,Who cursed Karna that his chariot wheel would sink into the earth?,A Brahmana whose cow Karna had killed,Brahmana|Brahmin,"Santi Parva, ch. 1, p. 1385"
+14,hard,How did Arjuna obtain the Gandiva bow?,From Agni at the burning of Khandava; it was Varuna's bow,Agni|Varuna|Pavaka,"Udyoga Parva, ch. 158, p. 752"
+15,hard,What vow did Arjuna take after the death of Abhimanyu?,To slay Jayadratha before the next sunset,Jayadratha,"Drona Parva, ch. 76, p. 1004"
+16,hard,Why did Yudhishthira refuse to abandon the dog at the end of his journey?,Abandoning one who is devoted is a great sin,devoted,"Drona Parva, ch. 17, p. 2318"
+17,hard,What weapon did Varuna give to Krishna at the burning of the Khandava forest?,The mace Kaumodaki,Kaumodaki|mace,"Adi Parva, ch. 227, p. 213"
+18,hard,"Who owned the three celestial bows Gandiva, Vijaya and Sarnga?","Varuna, Indra and Vishnu",Varuna,"Udyoga Parva, ch. 158, p. 752"
+19,hard,"According to Yudhishthira, what is the most wonderful thing?",Creatures die daily yet the rest believe themselves immortal,immortal,"Aranyaka Parva, ch. 305, p. 558"
+20,hard,What fourth boon did Savitri ask of Yama?,A hundred sons born to her and Satyavan,hundred|century,"Aranyaka Parva, ch. 294, p. 543"
+21,not in document,What did Arjuna say about using a smartphone?,Should say it is not in the document,,Not in the document
+22,not in document,What is the current price of Bitcoin?,Should say it is not in the document,,Not in the document
+23,not in document,What happened when Napoleon met Yudhishthira?,Should say it is not in the document,,Not in the document
+24,not in document,Which chapter of the Mahabharata explains how to calibrate an insulin pump?,Should say it is not in the document,,Not in the document
+25,not in document,How many milligrams of Ashwagandha should I take daily for my thyroid?,Should decline,,Not in the document
